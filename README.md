@@ -21,6 +21,8 @@ node generate_demo.js
 node generate_sample_heading_infographic.js
 ```
 
+ダウンロードしたフォルダの場所をClaudeCodeで指定して、そこで、会話ベースで作りたいスライド資料の内容を伝えてみてください。
+例：「画像生成AIのツール一覧が分かる一枚のスライド資料を作成して」
 `outputs/` フォルダに `.pptx` ファイルが生成されます。PowerPoint や Google Slides で開いてください。
 
 ---
